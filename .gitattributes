@@ -1,0 +1,25 @@
+# 既定：テキストは自動判定し、リポジトリ内は LF、チェックアウトも LF に統一
+# （Git for Windows の core.autocrlf=true を上書きし、2台のPCで同じ中身にする）
+* text=auto eol=lf
+
+# Windows バッチは CRLF でないと動かない
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+# VBScript は UTF-16（日本語メッセージのため）。改行変換・差分表示をしない
+*.vbs binary
+
+# バイナリ（改行変換・差分表示をしない）
+*.png  binary
+*.jpg  binary
+*.jpeg binary
+*.gif  binary
+*.webp binary
+*.ico  binary
+*.pdf  binary
+*.xlsx binary
+*.xls  binary
+*.woff  binary
+*.woff2 binary
+*.ttf  binary
+*.otf  binary
